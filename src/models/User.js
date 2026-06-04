@@ -18,7 +18,7 @@ var userSchema = new Schema({
     },
     role: {
         type: String,
-        default: 'admin' // either 'user' or 'admin'
+        default: 'user' // either 'user' or 'admin'
     },
     createdAt: {
         type: Date,
